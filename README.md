@@ -1,7 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="AliTube" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/alikernel2026/AliTube-releases/releases/latest"><b>⬇ Download the latest version</b></a>
+  <a href="https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk"><b>⬇ Download for phone (1.0.85)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk"><b>⬇ Download for TV (1.0.2)</b></a>
   &nbsp;·&nbsp;
   <a href="https://alitube.pages.dev/">Website</a>
   &nbsp;·&nbsp;
@@ -20,12 +22,12 @@ This page holds the app's releases (the installable APK files) only.
 
 ### Download
 
-Open [the latest release](https://github.com/alikernel2026/AliTube-releases/releases/latest) and download:
+| Download | For | SHA-256 |
+| --- | --- | --- |
+| [**AliTube-1.0.85.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk) · 21.0 MB | Android phones and tablets (Android 8 or newer) | `5998c77e6d3e32b4fe284903958064adec9c7519a8a5fc39e2f2362f260836af` |
+| [**AliTube-TV-1.0.2.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk) · 1.2 MB | Android TV and Google TV | `e03a7b655a5e9b6296debfddbf737a7ffada7e26fdd57c3bdfcd696f82bf2176` |
 
-| File | For |
-| --- | --- |
-| `AliTube-x.y.z.apk` | Android phones and tablets (Android 8 or newer) |
-| `AliTube-TV-x.y.z.apk` | Android TV and Google TV |
+**What's new in 1.0.85:** dislike count, repeat a part of a video (A-B), block channels and words, hide Shorts, download a whole playlist, and data saver or audio only on mobile data. The Tajawal font across the app.
 
 The same files are on [alitube.pages.dev](https://alitube.pages.dev/), and the app updates itself from inside the app.
 
@@ -45,19 +47,11 @@ Every AliTube file is signed with the same key. Its certificate SHA-256 fingerpr
 40:06:6A:3E:2F:0E:9D:12:05:38:F7:9F:63:09:4B:94:AD:91:84:34:49:F3:E8:8B:58:46:3D:74:C6:7D:18:40
 ```
 
-Each release also lists the SHA-256 of its files. If a file you got somewhere else does not match, do not install it.
+The SHA-256 of each file is in the table above. If a file you got somewhere else does not match, do not install it.
 
 ### Privacy
 
 No ads and no tracking tools. Once a day the app sends a random number and its version, only to count how many people use it: never your name, account or what you watch.
-
-### Get updates automatically with Obtainium
-
-Add this page's address in [Obtainium](https://github.com/ImranR98/Obtainium) and new releases reach you on their own:
-
-```
-https://github.com/alikernel2026/AliTube-releases
-```
 
 ---
 
@@ -73,12 +67,12 @@ https://github.com/alikernel2026/AliTube-releases
 
 ### التحميل
 
-افتح [آخر إصدار](https://github.com/alikernel2026/AliTube-releases/releases/latest) ونزّل:
-
-| الملف | لـ |
+| التحميل | لـ |
 | --- | --- |
-| `AliTube-x.y.z.apk` | التلفونات والتابلت (أندرويد 8 أو أحدث) |
-| `AliTube-TV-x.y.z.apk` | Android TV و Google TV |
+| [**AliTube-1.0.85.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk) · 21.0 ميغا | التلفونات والتابلت (أندرويد 8 أو أحدث) |
+| [**AliTube-TV-1.0.2.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk) · 1.2 ميغا | Android TV و Google TV |
+
+**الجديد بـ1.0.85:** عدد «ما عجبني»، تكرار جزء من الفيديو (A-B)، حجب القنوات والكلمات، إخفاء الشورتس، تحميل قائمة تشغيل كاملة، وتوفير البيانات أو صوت بس على بيانات الموبايل. خط تجوال لكل التطبيق.
 
 نفس الملفات موجودة بموقع [alitube.pages.dev](https://alitube.pages.dev/)، والتطبيق يتحدث من داخله.
 
@@ -102,23 +96,11 @@ https://github.com/alikernel2026/AliTube-releases
 
 </div>
 
-وكل إصدار مكتوب بيه بصمة ملفاته (SHA-256). إذا ملف جبته من مكان ثاني ما يطابق، لا تثبّته.
+وبصمة كل ملف (SHA-256) مكتوبة بالقسم الإنكليزي فوگ. إذا ملف جبته من مكان ثاني ما يطابق، لا تثبّته.
 
 ### الخصوصية
 
 ما بيه إعلانات ولا أدوات تتبّع. بس مرة باليوم يرسل رقم عشوائي ورقم النسخة حتى نعرف عدد المستخدمين، بدون اسمك ولا حسابك ولا شنو تشوف.
-
-### التحديث التلقائي ويا Obtainium
-
-أضف رابط هاي الصفحة بتطبيق [Obtainium](https://github.com/ImranR98/Obtainium) ويوصلك كل إصدار جديد وحده:
-
-<div dir="ltr">
-
-```
-https://github.com/alikernel2026/AliTube-releases
-```
-
-</div>
 
 </div>
 
