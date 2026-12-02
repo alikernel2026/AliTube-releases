@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="AliTube" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk"><b>⬇ Download for phone (1.0.85)</b></a>
+  <a href="https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.1.0.apk"><b>⬇ Download for phone (1.1.0)</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk"><b>⬇ Download for TV (1.0.2)</b></a>
   &nbsp;·&nbsp;
@@ -24,10 +24,10 @@ This page holds the app's releases (the installable APK files) only.
 
 | Download | For | SHA-256 |
 | --- | --- | --- |
-| [**AliTube-1.0.85.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk) · 21.0 MB | Android phones and tablets (Android 8 or newer) | `5998c77e6d3e32b4fe284903958064adec9c7519a8a5fc39e2f2362f260836af` |
+| [**AliTube-1.1.0.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.1.0.apk) · 21.2 MB | Android phones and tablets (Android 8 or newer) | `0473f26372502bed7b678935f48398666bb132eaee92a8086fc2bc9374535f18` |
 | [**AliTube-TV-1.0.2.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk) · 1.2 MB | Android TV and Google TV | `e03a7b655a5e9b6296debfddbf737a7ffada7e26fdd57c3bdfcd696f82bf2176` |
 
-**What's new in 1.0.85:** dislike count, repeat a part of a video (A-B), block channels and words, hide Shorts, download a whole playlist, and data saver or audio only on mobile data. The Tajawal font across the app.
+**What's new in 1.1.0:** videos start in the best quality up to 8K, chapters on the bar and a small picture while dragging it, hold for 2x, pinch to zoom, sound and brightness by swiping in full screen, volume boost and skip silence, a Downloads page that plays without internet, the cast button in portrait, and steadier downloads with sound.
 
 The same files are on [alitube.pages.dev](https://alitube.pages.dev/), and the app updates itself from inside the app.
 
@@ -69,10 +69,10 @@ No ads and no tracking tools. Once a day the app sends a random number and its v
 
 | التحميل | لـ |
 | --- | --- |
-| [**AliTube-1.0.85.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.0.85.apk) · 21.0 ميغا | التلفونات والتابلت (أندرويد 8 أو أحدث) |
+| [**AliTube-1.1.0.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-1.1.0.apk) · 21.2 ميغا | التلفونات والتابلت (أندرويد 8 أو أحدث) |
 | [**AliTube-TV-1.0.2.apk**](https://github.com/alikernel2026/AliTube-releases/raw/main/download/AliTube-TV-1.0.2.apk) · 1.2 ميغا | Android TV و Google TV |
 
-**الجديد بـ1.0.85:** عدد «ما عجبني»، تكرار جزء من الفيديو (A-B)، حجب القنوات والكلمات، إخفاء الشورتس، تحميل قائمة تشغيل كاملة، وتوفير البيانات أو صوت بس على بيانات الموبايل. خط تجوال لكل التطبيق.
+**الجديد بـ1.1.0:** الفيديو يبدا بأعلى جودة لحد 8K، فصول الفيديو بالشريط وصورة صغيرة وإنت تسحبه، ضغطة مطوّلة لسرعة 2x، تقريب بإصبعين، الصوت والإضاءة بالسحب بالشاشة الكاملة، تقوية الصوت وتخطي السكوت، صفحة التنزيلات تشتغل بدون نت، زر الإرسال للتلفزيون بالطول، وتنزيل أثبت ويا الصوت.
 
 نفس الملفات موجودة بموقع [alitube.pages.dev](https://alitube.pages.dev/)، والتطبيق يتحدث من داخله.
 
